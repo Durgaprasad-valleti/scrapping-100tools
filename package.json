@@ -1,0 +1,26 @@
+{
+  "name": "policy-scraper",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Web scraper for extracting policy documents using Puppeteer and Cheerio.",
+  "main": "scrape-policies.js",
+  "scripts": {
+    "start": "node scrape-policies.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "cheerio": "^1.1.2",
+    "franc": "^6.2.0",
+    "puppeteer": "^24.24.1",
+    "puppeteer-extra": "^3.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2"
+  },
+  "keywords": [
+    "scraper",
+    "puppeteer",
+    "cheerio",
+    "javascript"
+  ],
+  "author": "",
+  "license": "ISC"
+}
